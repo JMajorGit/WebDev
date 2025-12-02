@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Page 1</title>
+    <style>
+        body {
+            background-color: #252525;
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        a {
+
+            color: white;
+            border-radius: 15px;
+            font-size: 20px;
+        }
+        a:hover {
+            color: #FFFFFF;
+        }
+        footer {
+            color: #D4D4D4;
+            text-align: center;
+            padding: 20px 0;
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+        }
+
+        @keyframes rainbow-animation {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .rainbow-header {
+            background: linear-gradient(to right, red, orange, yellow, green, blue, indigo, violet, red);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: rainbow-animation 5s infinite linear;
+            background-size: 200% auto;
+        }
+        ol {
+              list-style: none;
+              text-align: center;
+          }
+        li {
+            display: inline-block;
+            color: #ae1e1e;
+            padding: 16px;
+            border-radius: 6px;
+            margin: 40px 10px 40px 10px;
+            box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+        }
+    </style>
+</head>
+<body>
+
+    <ol>
+        <li><a class = "rainbow-header" href="Homepage.html">Back to home</a></li>
+        <li><a class = "rainbow-header" href="page2.html">Page 2</a></li>
+        <li><a class = "rainbow-header" href="page3.html">Page 3</a></li>
+        <li><a class = "rainbow-header" href="page4.html">Page 4</a></li>
+        <li><a class = "rainbow-header" href="page5.html">Page 5</a></li>
+    </ol>
+    <footer>
+    </footer>
+</body>
+</html>

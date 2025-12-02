@@ -1,0 +1,50 @@
+body {
+    background-color: #252525;
+    font-family: sans-serif;
+    font-size: 50px;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+h1 {
+    color: #D4D4D4;
+    font-size: 100px;
+}
+@keyframes rainbow-animation {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+.gemini-header {
+    background: linear-gradient(to right, red, orange, yellow, green, blue, indigo, violet, red);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: rainbow-animation 5s infinite linear;
+    background-size: 200% auto;
+}
+ul {
+    list-style-type: none;
+    padding: 0;
+    display: inline-block;
+}
+li {
+    padding: 8px 16px;
+}
+li:hover {
+    background-color: #454545;
+}
+a {
+    color: #D4D4D4;
+    text-decoration: none;
+}
+a:hover {
+    color: #FFFFFF;
+}
+footer {
+    color: #D4D4D4;
+    text-align: center;
+    padding: 20px 0;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
